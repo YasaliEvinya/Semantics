@@ -1,0 +1,49 @@
+<DOCTYPE html>
+    <html>
+        <head>
+            <link rel="stylesheet" type="text/css" href="style.css">
+        </head>
+        <body>
+            <header>
+                <h1>Navigational Links</h1>
+                <nav>
+                    <ul>
+                        <li><a href="#home">Home</li></a>
+                        <li><a href="#posts">Posts</li></a>
+                        <li><a href="#contact">Contact</li></a>
+                    </ul>
+                </nav>
+            </header>
+             <main>
+                <section>
+                    <article>
+                        <h2> Facts of Dogs </h2>
+                        <p>
+                            Dogs have a sense of time.It's been proven that they know the difference of a hour and five.If conditioned, they can pedrict future events ,such as regular walks.
+                        </p>
+                    </article>
+                    <aside>
+                        <p> A study conducted dogs away from their owners show the most affection!
+                        </p>
+                    </aside>
+                </section>
+                <figure>
+                    <img src=c:\Users\bhagy\Downloads\dog.jpeg/>
+                    <figcaption> Cute dogs. </figcaption>
+                </figure>
+                <audio controls>
+                    <source src= "Dog barking.mp3" type=audio mp.3/>
+                </audio>
+                <video>
+                    <video src= "dog video" mp.4>
+                    </video>
+<elmbed src=" dog on beach .GIF"/>
+
+                </main>
+
+                <footer>
+                    <p> Contact me at + 0717955955</p>
+                </footer>
+
+        </body>
+    </html>
